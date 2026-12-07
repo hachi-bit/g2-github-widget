@@ -89,7 +89,8 @@ async function ciStatus() {
     if (FAILED.has(latest.conclusion)) failed++
   }
   if (withRuns === 0) return 'CI なし'
-  return failed === 0 ? 'CI ✓ 全部成功' : `CI ✗ 失敗${failed}件`
+  // ✓ ✗ はグラスのフォントに無く空白になるため OK / NG で表示する
+  return failed === 0 ? 'CI OK 全部成功' : `CI NG 失敗${failed}件`
 }
 
 async function recent() {

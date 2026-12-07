@@ -51,7 +51,7 @@ async function load() {
     const res = await fetch(`${URL}?t=${Date.now()}`, { cache: 'no-store' })
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     const d = (await res.json()) as WidgetData
-    show([d.header, d.pr, d.issue, d.ci, d.updated, '', d.recent, '', 'tap:reload 2tap:exit'].join('\n'))
+    show([d.header, d.pr, d.issue, d.ci, d.updated, '', d.recent, 'tap:reload 2tap:exit'].join('\n'))
   } catch (e) {
     show(`GitHub widget.json error\n${e instanceof Error ? e.message : String(e)}\n\ntap:retry 2tap:exit`)
   }
