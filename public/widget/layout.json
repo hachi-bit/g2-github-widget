@@ -1,0 +1,25 @@
+{
+  "card": {
+    "containerTotalNum": 5,
+    "textObject": [
+      { "containerID": 1, "containerName": "header",  "xPosition": 16, "yPosition": 16,  "width": 320, "height": 28, "content": "GitHub" },
+      { "containerID": 2, "containerName": "pr",      "xPosition": 16, "yPosition": 44,  "width": 320, "height": 28, "content": "" },
+      { "containerID": 3, "containerName": "issue",   "xPosition": 16, "yPosition": 72,  "width": 320, "height": 28, "content": "" },
+      { "containerID": 4, "containerName": "ci",      "xPosition": 16, "yPosition": 100, "width": 320, "height": 28, "content": "" },
+      { "containerID": 5, "containerName": "updated", "xPosition": 16, "yPosition": 128, "width": 320, "height": 28, "content": "" }
+    ],
+    "imageObject": []
+  },
+  "expanded": {
+    "containerTotalNum": 6,
+    "textObject": [
+      { "containerID": 1, "containerName": "header",  "xPosition": 16, "yPosition": 8,   "width": 544, "height": 28, "content": "GitHub" },
+      { "containerID": 2, "containerName": "pr",      "xPosition": 16, "yPosition": 36,  "width": 544, "height": 28, "content": "" },
+      { "containerID": 3, "containerName": "issue",   "xPosition": 16, "yPosition": 64,  "width": 544, "height": 28, "content": "" },
+      { "containerID": 4, "containerName": "ci",      "xPosition": 16, "yPosition": 92,  "width": 544, "height": 28, "content": "" },
+      { "containerID": 5, "containerName": "updated", "xPosition": 16, "yPosition": 120, "width": 544, "height": 28, "content": "" },
+      { "containerID": 6, "containerName": "recent",  "xPosition": 16, "yPosition": 156, "width": 544, "height": 84, "content": "" }
+    ],
+    "imageObject": []
+  }
+}

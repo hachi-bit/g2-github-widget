@@ -1,0 +1,42 @@
+{
+  "layout": "layout.json",
+  "config": {},
+  "interval": {
+    "seconds": 600
+  },
+  "data": {
+    "interval": 600,
+    "endpoint": "https://hachi-bit.github.io/g2-github-widget/widget.json",
+    "request": {
+      "method": "GET",
+      "url": "https://hachi-bit.github.io/g2-github-widget/widget.json"
+    },
+    "responseMap": {
+      "header": "$.header",
+      "pr": "$.pr",
+      "issue": "$.issue",
+      "ci": "$.ci",
+      "updated": "$.updated",
+      "recent": "$.recent"
+    }
+  },
+  "defaultData": {
+    "config": {},
+    "response": {
+      "header": "GitHub hachi-bit",
+      "pr": "PR 0件（レビュー待ち0）",
+      "issue": "Issue 0件",
+      "ci": "CI 確認中",
+      "updated": "更新 --:--",
+      "recent": "読み込み中…"
+    }
+  },
+  "bindings": {
+    "header": { "from": "data.header" },
+    "pr": { "from": "data.pr" },
+    "issue": { "from": "data.issue" },
+    "ci": { "from": "data.ci" },
+    "updated": { "from": "data.updated" },
+    "recent": { "from": "data.recent" }
+  }
+}

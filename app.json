@@ -1,0 +1,17 @@
+{
+  "package_id": "com.hachibit.g2githubwidget",
+  "edition": "202601",
+  "name": "G2 GitHub Widget",
+  "version": "0.1.0",
+  "min_app_version": "2.5.0",
+  "min_sdk_version": "0.0.16",
+  "entrypoint": "index.html",
+  "permissions": [
+    {
+      "name": "network",
+      "desc": "Reads the public GitHub status JSON published on GitHub Pages.",
+      "whitelist": ["https://hachi-bit.github.io"]
+    }
+  ],
+  "supported_languages": ["en", "ja"]
+}
